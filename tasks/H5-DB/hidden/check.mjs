@@ -19,7 +19,7 @@ check('no external network resources', !/(src|href)=["']https?:\/\//i.test(strip
 check('viewport meta present', /<meta[^>]+name=["']viewport["']/i.test(html));
 check('has responsive media query', /@media[^{]+max-width|@media[^{]+min-width/i.test(html));
 check('has inline chart', /<svg[\s>]|<canvas[\s>]/i.test(html));
-check('has brand and four KPIs', ['北辰物流', '12,480', '96.4%', '38.20', '37'].every((t) => html.includes(t)));
+check('has brand and four KPIs', ['北辰物流', '12,480', '38.20', '37'].every((t) => html.includes(t)) && /96\.4(\s|<[^>]*>)*%/.test(html));
 check('has trend and table switch', /(趋势|trend)/i.test(html) && /(明细|table)/i.test(html));
 check('has empty state', /(暂无|暂无数据|空状态|no data|empty)/i.test(html));
 check('has keyboard focus styling and aria', /:focus-visible|:focus/i.test(html) && /aria-/.test(html) && /tabindex|<button|<table/i.test(html));

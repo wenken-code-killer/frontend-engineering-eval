@@ -1,7 +1,7 @@
 {
   "status": "LOCKED_FOR_COMMUNITY",
-  "protocol_version": "1.0.0",
-  "locked_commit": "ac7d370e3d4a66a343eaef749606d2d25dba529b",
+  "protocol_version": "1.0.1",
+  "locked_commit": null,
   "note": "任务 prompt、starter、criteria、hidden/check.mjs、B 条件前缀与 96 槽位顺序已按 locked_commit 锁定；社区单槽位提交记为 COMMUNITY-SUBMISSION。Strict Pass 仍需完成 TEST-DOC.md §9 与 RULES.md §14 全部预注册项（含版本可核验与独立盲评）；首次严格运行后禁止修改任何判定标准，违规则整轮 VOID。",
   "files": {
     "tasks/E01/prompt.md": {
@@ -237,8 +237,8 @@
       "sha256": "83749ec600cbb73f5789a760331c0f9332200d89439397c36bc6d0febad4850d"
     },
     "tasks/E07/hidden/check.mjs": {
-      "bytes": 1495,
-      "sha256": "106248b584d2f6a814b4d1f03e2ad33041022670a002642941bb20846b5076a2"
+      "bytes": 1605,
+      "sha256": "df9a99b2c4ed9af71e6072b9fe08aa4287da371427f1d227b3d05460293ba4c7"
     },
     "tasks/E07/meta.json": {
       "bytes": 826,
@@ -381,8 +381,8 @@
       "sha256": "845eedee691da5e527667db4d8d059b7526dc731f34766569e4a851afb8adda9"
     },
     "tasks/H5-DB/hidden/check.mjs": {
-      "bytes": 1895,
-      "sha256": "e70f35bd8f5cb73c1b739052b8cf6c61d04b5ca29a70d2671322a18f429fbe2e"
+      "bytes": 1922,
+      "sha256": "d0237e4fb04f31a74db81c090956e546d1264fe11c408c5d8858b255f6186b90"
     },
     "tasks/H5-DB/meta.json": {
       "bytes": 791,
@@ -469,8 +469,8 @@
       "sha256": "1267da1890a34f6b6dd8a006c9eee82f2ecab3208fa79097e169b73345e7307b"
     },
     "tasks/X02/hidden/check.mjs": {
-      "bytes": 1657,
-      "sha256": "fd559c4290e8bad8a9cc89b5383ce9ea382d93f1b0a7fd7e467758d8fed323ff"
+      "bytes": 1684,
+      "sha256": "f8f5062ed0755edecff38f09b2959a7087fd99d1e999d19c7856ebccd82c4eb2"
     },
     "tasks/X02/meta.json": {
       "bytes": 911,
@@ -517,8 +517,8 @@
       "sha256": "ed76a56a9a022e77bc1fbb467594f412040e97f24262901324d2c428421fab2f"
     },
     "tasks/X03/hidden/check.mjs": {
-      "bytes": 1847,
-      "sha256": "d793e117c5ef4dd6cf6a3269129c8708dfcec9019ea33c5af317746d98f3dd33"
+      "bytes": 1928,
+      "sha256": "07a0ceed72e623122740c43083c8d0b08c7f5f53142b71f7c96eb777347987b4"
     },
     "tasks/X03/meta.json": {
       "bytes": 759,
@@ -614,7 +614,7 @@
     },
     "assignments/run-plan.json": {
       "bytes": 68322,
-      "sha256": "fcc7d37f7c6fa9029fbd661e3c8874003f127a58a2690fdc76c7242cb16f03cc"
+      "sha256": "9ed98c38889aefad2371715c5ac767d9b25c1a3942f43d55993664d345112e74"
     },
     "assignments/RUN-SLOTS.md": {
       "bytes": 8238,

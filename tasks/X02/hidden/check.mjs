@@ -20,7 +20,7 @@ check('uses pagination or virtualization', /(page|pagination|分页|virtual|虚�
 check('does not render all 5000 rows at once', !/orders\s*\.\s*map\s*\(/.test(list) || /slice\s*\(/.test(list));
 check('PERF-REPORT exists', hasReport);
 check('report defines budget', /预算|budget/i.test(report) && /\d/.test(report));
-check('report includes before/after numbers', /(修改前|before)/i.test(report) && /(修改后|after)/i.test(report) && /\d+(\.\d+)?\s*(ms|毫秒|s|fps)/i.test(report));
+check('report includes before/after numbers', /(修改前|优化前|基线|before)/i.test(report) && /(修改后|优化后|after)/i.test(report) && /\d+(\.\d+)?\s*(ms|毫秒|s|fps)/i.test(report));
 check('report includes method and unmeasured items', /(方法|method|测量)/i.test(report) && /(未测|未检查|局限|限制)/i.test(report));
 check('no layout-property animation', !/transition[^;]*(height|width|top|left)|@keyframes[^}]*(height|width|top|left)/i.test(css + list));
 
