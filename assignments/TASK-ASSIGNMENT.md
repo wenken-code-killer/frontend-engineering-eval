@@ -58,7 +58,7 @@ frontend-engineering-eval/
 ├─ assignments/
 │  ├─ TASK-ASSIGNMENT.md       # 本文件
 │  ├─ run-plan.json            # 96 个运行槽位与固定顺序
-│  ├─ file-manifest.json       # 当前草案文件哈希清单
+│  ├─ file-manifest.json       # 已锁定文件哈希清单
 │  └─ build-plan.mjs           # 重新生成 run-plan/meta/manifest
 ├─ tasks/
 │  ├─ INDEX.md                 # 任务索引

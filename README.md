@@ -32,7 +32,7 @@ node scripts/prepare-slot.mjs E01 A 1
 - Strict test protocol and blank result template: [`TEST-DOC.md`](TEST-DOC.md)
 - Strict evaluation rules: [`RULES.md`](RULES.md)
 - Task allocation and file layout: [`assignments/TASK-ASSIGNMENT.md`](assignments/TASK-ASSIGNMENT.md)
-- Full review pack — all 16 prompts and criteria: [`REVIEW.md`](REVIEW.md)
+- Locked review pack — all 16 prompts and criteria: [`REVIEW.md`](REVIEW.md)
 - Task index: [`tasks/INDEX.md`](tasks/INDEX.md)
 - 96 run slots (machine-readable): [`assignments/run-plan.json`](assignments/run-plan.json); human-readable: [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md)
 - Community guide and templates: [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md), [`contributions/README.md`](contributions/README.md)

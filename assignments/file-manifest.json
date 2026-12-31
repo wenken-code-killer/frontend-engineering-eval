@@ -581,12 +581,12 @@
       "sha256": "85134a9694c880c9dbd816c5bd1b3c6d82050ca712bf2697475a3afe31e08cc3"
     },
     "README.md": {
-      "bytes": 3331,
-      "sha256": "74fdfc1f98a0dedf4eeacc2a14e7daa61a99aca4d6e5292fbe9968ead62ef901"
+      "bytes": 3333,
+      "sha256": "68f7cad58493341dcf82409cfd31a7e8b3c9b55d1f0c7dc6c5d084c50f8cea08"
     },
     "README.ch.md": {
       "bytes": 3002,
-      "sha256": "a5758e28cc9f1dd523ea81722e6931055b29da58bc80fb3fc62b0c8a11a6848d"
+      "sha256": "8b929c546f0d488c21bc6f9fe2875d99f1994ba083e20fff810bb4d3b58fe887"
     },
     "TEST-DOC.md": {
       "bytes": 16419,
@@ -598,7 +598,7 @@
     },
     "REVIEW.md": {
       "bytes": 33994,
-      "sha256": "46f78c0dade9c94c0d258a9fff4d0771235b3a4e154e9c22de29dd37617ccb6a"
+      "sha256": "ee7aaab3086e09460860fe13de1b76f722f7dfb636657bbdb45bb2437c1cd619"
     },
     "CALL-FOR-TESTERS.md": {
       "bytes": 4233,
@@ -609,8 +609,8 @@
       "sha256": "e4d070ebade06ac8421da43f74df7164322fdb89b64ba6414156e18d982b909a"
     },
     "assignments/TASK-ASSIGNMENT.md": {
-      "bytes": 7606,
-      "sha256": "0d9a0965b4a4d1b4b78309c0a1bd617be758878fe8811595f9327d54df736ec2"
+      "bytes": 7603,
+      "sha256": "156c476e854a116b85c6993e0d7c78d4db500e6a5d3a6980a80840d188bbde44"
     },
     "assignments/run-plan.json": {
       "bytes": 68322,

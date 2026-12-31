@@ -4,7 +4,7 @@ import { join, resolve } from 'node:path';
 const repo = resolve(import.meta.dirname, '..');
 const tasks = ['E01','E02','E03','E04','E05','E06','E07','E08','E09','E10','H5-DB','H5-BG','X01','X02','X03','X04'];
 const lines = [
-  '# 严格测评任务总览（供评审）',
+  '# 严格测评任务总览（已锁定）',
   '',
   '> 状态：`LOCKED_FOR_COMMUNITY`（协议已锁定，尚未运行，无任何实测数据）',
   '> 严格基线方案署名（非社区提交执行者）：主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra',

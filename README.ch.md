@@ -24,7 +24,7 @@
 - 严格测试方案与空白结果模板：[TEST-DOC.md](TEST-DOC.md)
 - 严格测试规范（同版配套）：[RULES.md](RULES.md)
 - 任务分配与文件布局：[assignments/TASK-ASSIGNMENT.md](assignments/TASK-ASSIGNMENT.md)
-- 16 项任务提示词与验收总览（供评审）：[REVIEW.md](REVIEW.md)
+- 16 项任务提示词与验收总览（已锁定）：[REVIEW.md](REVIEW.md)
 - 任务索引：[tasks/INDEX.md](tasks/INDEX.md)
 - 96 次运行槽位分配：[assignments/run-plan.json](assignments/run-plan.json)（人读版：[assignments/RUN-SLOTS.md](assignments/RUN-SLOTS.md)）
 - 大众参与指南与提交模板：[CALL-FOR-TESTERS.md](CALL-FOR-TESTERS.md)、[contributions/README.md](contributions/README.md)
