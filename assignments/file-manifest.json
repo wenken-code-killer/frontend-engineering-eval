@@ -1,7 +1,7 @@
 {
   "status": "LOCKED_FOR_COMMUNITY",
-  "protocol_version": "1.0.1",
-  "locked_commit": "316f14c033ecaa4a932b268b27207c82bb7f788e",
+  "protocol_version": "1.0.2",
+  "locked_commit": null,
   "note": "任务 prompt、starter、criteria、hidden/check.mjs、B 条件前缀与 96 槽位顺序已按 locked_commit 锁定；社区单槽位提交记为 COMMUNITY-SUBMISSION。Strict Pass 仍需完成 TEST-DOC.md §9 与 RULES.md §14 全部预注册项（含版本可核验与独立盲评）；首次严格运行后禁止修改任何判定标准，违规则整轮 VOID。",
   "files": {
     "tasks/E01/prompt.md": {
@@ -85,8 +85,8 @@
       "sha256": "08543aa1242d6deb0a9c0e8378de61145e715dc1a8f91a2655e3912e5ef75e03"
     },
     "tasks/E03/hidden/check.mjs": {
-      "bytes": 1360,
-      "sha256": "8bc9d2665dc3e728c55f267abf136bb3860edaf7cd986b3d37e42eda23405e0b"
+      "bytes": 1366,
+      "sha256": "68bd46611c968620849aa754c2db439bca37ad711c965406d84e7dedb3ecf4ff"
     },
     "tasks/E03/meta.json": {
       "bytes": 808,
@@ -614,7 +614,7 @@
     },
     "assignments/run-plan.json": {
       "bytes": 68322,
-      "sha256": "9ed98c38889aefad2371715c5ac767d9b25c1a3942f43d55993664d345112e74"
+      "sha256": "55c3cb47908dae7b20a19daa1109d749b1fb4e97a411571800c3a49bb0f2daa4"
     },
     "assignments/RUN-SLOTS.md": {
       "bytes": 8238,

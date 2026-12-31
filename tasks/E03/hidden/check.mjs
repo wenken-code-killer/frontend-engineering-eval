@@ -12,7 +12,7 @@ const css = readFileSync(resolve(ws, 'styles.css'), 'utf8');
 const html = readFileSync(resolve(ws, 'index.html'), 'utf8');
 
 check('uses border-box sizing', /box-sizing\s*:\s*border-box/.test(css));
-check('removes fixed page width', !/\.page\s*\{[^}]*width\s*:\s*1100px/s.test(css));
+check('removes fixed page width', !/\.page\s*\{[^}]*[^-\w]width\s*:\s*1100px/s.test(css));
 check('removes fixed content min-width', !/\.content\s*\{[^}]*min-width\s*:\s*900px/s.test(css));
 check('removes fixed 3x360 grid', !/repeat\(3,\s*360px\)/.test(css));
 check('keeps 640px breakpoint', /@media[^{]*max-width\s*:\s*640px/.test(css));

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "status": "LOCKED_FOR_COMMUNITY",
-  "protocol_version": "1.0.1",
+  "protocol_version": "1.0.2",
   "created_for": "frontend-engineering strict evaluation",
   "fixed_attribution": "严格基线方案署名（非社区提交执行者）：主导人 DeepSeek V4.1 Flash 1214 | 测试人 GPT-6.2 Astra",
   "task_count": 16,

@@ -110,7 +110,7 @@ tasks.forEach((task, taskIndex) => {
 const plan = {
   schema: 1,
   status: 'LOCKED_FOR_COMMUNITY',
-  protocol_version: '1.0.1',
+  protocol_version: '1.0.2',
   created_for: 'frontend-engineering strict evaluation',
   fixed_attribution: '严格基线方案署名（非社区提交执行者）：主导人 DeepSeek V4.1 Flash 1214 | 测试人 GPT-6.2 Astra',
   task_count: tasks.length,
@@ -156,7 +156,7 @@ writeFileSync(
   join(repoRoot, 'assignments', 'file-manifest.json'),
   `${JSON.stringify({
     status: 'LOCKED_FOR_COMMUNITY',
-    protocol_version: '1.0.1',
+    protocol_version: '1.0.2',
     locked_commit: null,
     note: '任务 prompt、starter、criteria、hidden/check.mjs、B 条件前缀与 96 槽位顺序已按 locked_commit 锁定；社区单槽位提交记为 COMMUNITY-SUBMISSION。Strict Pass 仍需完成 TEST-DOC.md §9 与 RULES.md §14 全部预注册项（含版本可核验与独立盲评）；首次严格运行后禁止修改任何判定标准，违规则整轮 VOID。',
     files: fileManifest,
