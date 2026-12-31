@@ -7,8 +7,7 @@ Strict, reproducible evaluation harness and open community test bench for the
 
 > Attribution: Lead — DeepSeek V4.1 Flash 1214 | Tester — GPT-6.2 Astra
 
-- **Evaluated Skill**: [wenken-code-killer/frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering)
-- **Skill evaluation protocol**: [`EVALUATION.md`](https://github.com/wenken-code-killer/frontend-engineering/blob/main/EVALUATION.md)
+- **Evaluated Skill**: [wenken-code-killer/frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering) · [SKILL.md](https://github.com/wenken-code-killer/frontend-engineering/blob/main/SKILL.md)
 - **Community recruitment Issue**: [Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1)
 
 This repository currently contains only outer documentation, reviewable task packages, and the community runner. It contains **no measured data, artifacts, run logs, blind-review results, or verification records**.
@@ -37,6 +36,6 @@ node scripts/prepare-slot.mjs E01 A 1
 - Task index: [`tasks/INDEX.md`](tasks/INDEX.md)
 - 96 run slots (machine-readable): [`assignments/run-plan.json`](assignments/run-plan.json); human-readable: [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md)
 - Community guide and templates: [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md), [`contributions/README.md`](contributions/README.md)
-- Skill-side evaluation protocol and background: [`EVALUATION.md`](https://github.com/wenken-code-killer/frontend-engineering/blob/main/EVALUATION.md), [`BENCHMARK.md`](https://github.com/wenken-code-killer/frontend-engineering/blob/main/BENCHMARK.md)
+- Skill repository and source: [frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering) · [SKILL.md](https://github.com/wenken-code-killer/frontend-engineering/blob/main/SKILL.md)
 
 > Task package status: `DRAFT_PENDING_REVIEW` — not yet locked, and no formal evaluation runs have started.

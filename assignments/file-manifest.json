@@ -579,12 +579,12 @@
       "sha256": "85134a9694c880c9dbd816c5bd1b3c6d82050ca712bf2697475a3afe31e08cc3"
     },
     "README.md": {
-      "bytes": 3016,
-      "sha256": "c68ddd06a13ce4aeb44eef505b026f8b77df3c4d3974471f6ff6a9a5a82f7ee8"
+      "bytes": 2929,
+      "sha256": "75556ff98c9ea607ccca24cc46673d84efe740909c1a58d122e4c14699aff302"
     },
     "README.ch.md": {
-      "bytes": 2681,
-      "sha256": "4dfd499f04a6f82ad4eff92f25fb21ad4c66cb2476cddedb341a6468f27fa4c2"
+      "bytes": 2621,
+      "sha256": "3b7c1226c3b437d37899a793a8ce3b5140ebdc2b82095c1f74ca98a94ab8895a"
     },
     "TEST-DOC.md": {
       "bytes": 16419,
