@@ -18,7 +18,7 @@
 - `A`：无 Skill 条件；`B`：有 Skill 条件
 - `1/2/3`：该条件下的第几次独立运行
 
-在招募 Issue 下评论 `认领 <run_id>` 即可，不要求一次认领多个。
+在 [招募 Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1) 下评论 `认领 <run_id>` 即可，不要求一次认领多个。
 
 ### 2. 准备独立工作区
 
@@ -66,4 +66,4 @@ node scripts/prepare-slot.mjs E01 A 1
 - 单槽位提交只作为社区证据，不单独声称严格通过；
 - 如果某个模型家族/版本凑齐完整 96 次且满足盲评、版本可核验、脚本锁定与全日志公开，才可能进入严格报告流程。
 
-需要帮助或想认领，直接在招募 Issue 下留言即可。
+需要帮助或想认领，直接在 [招募 Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1) 下留言即可。
