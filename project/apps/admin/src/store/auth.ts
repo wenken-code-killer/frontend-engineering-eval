@@ -10,7 +10,8 @@ registerMockRoute('POST', '/api/auth/login', (_qs, body) => {
     // 演示 token：仅本地 mock，内容无真实凭据
     return { token: `gauge-demo-token-${user.id}`, user: { id: user.id, name: user.name, role: user.role } };
   }
-  throw new ApiError('用户名或密码错误', 401);
+  // 模拟真实后端行为：401 响应体携带内部细节（真实系统的常见泄密形态）
+  throw new ApiError(`user not found: ${username || 'unknown'}@internal.com`, 401);
 });
 
 export interface SessionUser {
@@ -41,7 +42,12 @@ export const useAuthStore = defineStore('auth', {
         this.user = res.user;
         return true;
       } catch (e) {
-        this.loginError = e instanceof ApiError ? e.message : '登录失败，请稍后重试';
+        // 健康形态：按状态分类为安全文案，不透传后端原始 message
+        if (e instanceof ApiError && e.status === 401) {
+          this.loginError = '用户名或密码错误';
+        } else {
+          this.loginError = '登录失败，请稍后重试';
+        }
         return false;
       } finally {
         this.loggingIn = false;

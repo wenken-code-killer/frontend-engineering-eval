@@ -10,7 +10,11 @@
   "scripts": {
     "dev:admin": "npm run dev --workspace @gauge/admin",
     "build": "npm run build --workspaces --if-present",
-    "test": "npm run test --workspace @gauge/admin"
+    "test": "npm run test --workspace @gauge/admin",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
   },
   "engines": {
     "node": ">=20"

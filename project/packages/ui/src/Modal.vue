@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { watch, onBeforeUnmount } from 'vue';
+import { nextTick, ref, watch, onBeforeUnmount } from 'vue';
 
 const props = defineProps<{
   modelValue: boolean;
@@ -11,6 +11,9 @@ const emit = defineEmits<{
   (e: 'update:modelValue', v: boolean): void;
   (e: 'closed'): void;
 }>();
+
+const panel = ref<HTMLElement | null>(null);
+let lastFocused: HTMLElement | null = null;
 
 let cleanupFns: Array<() => void> = [];
 
@@ -24,12 +27,19 @@ function bindEscape() {
 
 watch(
   () => props.modelValue,
-  (open) => {
+  async (open) => {
     if (open) {
+      lastFocused = (document.activeElement as HTMLElement) || null;
       bindEscape();
+      await nextTick();
+      panel.value?.focus();
     } else {
       cleanupFns.forEach((fn) => fn());
       cleanupFns = [];
+      const target = lastFocused;
+      lastFocused = null;
+      await nextTick();
+      if (target && document.contains(target)) target.focus();
       emit('closed');
     }
   },
@@ -48,7 +58,15 @@ function close() {
 <template>
   <Teleport to="body">
     <div v-if="modelValue" class="g-modal-overlay" @click.self="close">
-      <div class="g-modal" role="dialog" aria-modal="true" :aria-label="title" :style="{ width: width || '480px' }">
+      <div
+        ref="panel"
+        class="g-modal"
+        role="dialog"
+        aria-modal="true"
+        :aria-label="title"
+        tabindex="-1"
+        :style="{ width: width || '480px' }"
+      >
         <header class="g-modal-header">
           <h3 class="g-modal-title">{{ title }}</h3>
           <button class="g-modal-close" type="button" aria-label="关闭" @click="close">×</button>

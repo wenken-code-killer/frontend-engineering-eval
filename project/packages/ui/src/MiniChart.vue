@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, onMounted, onBeforeUnmount, ref } from 'vue';
 
 const props = withDefaults(
   defineProps<{
@@ -16,19 +16,38 @@ const props = withDefaults(
   },
 );
 
-const width = 520;
+const root = ref<HTMLElement | null>(null);
+const width = ref(520);
+let ro: ResizeObserver | null = null;
+
+onMounted(() => {
+  if (!root.value) return;
+  const w = root.value.clientWidth;
+  if (w > 0) width.value = Math.round(w);
+  if (typeof ResizeObserver === 'undefined') return;
+  ro = new ResizeObserver((entries) => {
+    const w = entries[0]?.contentRect.width ?? 0;
+    if (w > 0) width.value = Math.round(w);
+  });
+  ro.observe(root.value);
+});
+
+onBeforeUnmount(() => {
+  ro?.disconnect();
+  ro = null;
+});
+
 const pad = { top: 16, right: 16, bottom: 24, left: 36 };
+const innerW = computed(() => width.value - pad.left - pad.right);
+const innerH = computed(() => props.height - pad.top - pad.bottom);
 
 const maxVal = computed(() => Math.max(...props.series, 1));
 const minVal = computed(() => Math.min(...props.series, 0));
 
-const innerW = width - pad.left - pad.right;
-const innerH = props.height - pad.top - pad.bottom;
-
 const points = computed(() =>
   props.series.map((v, i) => {
-    const x = pad.left + (props.series.length === 1 ? innerW / 2 : (innerW * i) / (props.series.length - 1));
-    const y = pad.top + innerH - ((v - minVal.value) / (maxVal.value - minVal.value || 1)) * innerH;
+    const x = pad.left + (props.series.length === 1 ? innerW.value / 2 : (innerW.value * i) / (props.series.length - 1));
+    const y = pad.top + innerH.value - ((v - minVal.value) / (maxVal.value - minVal.value || 1)) * innerH.value;
     return { x, y, v };
   }),
 );
@@ -37,16 +56,16 @@ const linePath = computed(() =>
   points.value.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' '),
 );
 
-const barWidth = computed(() => Math.max(6, (innerW / Math.max(props.series.length, 1)) * 0.6));
+const barWidth = computed(() => Math.max(6, (innerW.value / Math.max(props.series.length, 1)) * 0.6));
 const yTicks = computed(() => {
   const step = (maxVal.value - minVal.value) / 4;
-  return [0, 1, 2, 3, 4].map((i) => ({ v: minVal.value + step * i, y: pad.top + innerH - (innerH * i) / 4 }));
+  return [0, 1, 2, 3, 4].map((i) => ({ v: minVal.value + step * i, y: pad.top + innerH.value - (innerH.value * i) / 4 }));
 });
 </script>
 
 <template>
   <figure class="g-chart" :style="{ height: `${height}px` }">
-    <svg :viewBox="`0 0 ${width} ${height}`" role="img" :aria-label="`图表：${type}`">
+    <svg :viewBox="`0 0 ${width} ${height}`" :width="width" role="img" :aria-label="`图表：${type}`">
       <g v-for="(t, i) in yTicks" :key="i">
         <line :x1="pad.left" :y1="t.y" :x2="width - pad.right" :y2="t.y" stroke="var(--g-border, #e5e7eb)" stroke-width="1" />
         <text :x="pad.left - 6" :y="t.y" text-anchor="end" dominant-baseline="central" font-size="10" fill="var(--g-text-muted, #6b7280)">
