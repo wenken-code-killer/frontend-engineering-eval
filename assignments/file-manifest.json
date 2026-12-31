@@ -1,7 +1,7 @@
 {
   "status": "LOCKED_FOR_COMMUNITY",
   "protocol_version": "1.0.1",
-  "locked_commit": null,
+  "locked_commit": "316f14c033ecaa4a932b268b27207c82bb7f788e",
   "note": "任务 prompt、starter、criteria、hidden/check.mjs、B 条件前缀与 96 槽位顺序已按 locked_commit 锁定；社区单槽位提交记为 COMMUNITY-SUBMISSION。Strict Pass 仍需完成 TEST-DOC.md §9 与 RULES.md §14 全部预注册项（含版本可核验与独立盲评）；首次严格运行后禁止修改任何判定标准，违规则整轮 VOID。",
   "files": {
     "tasks/E01/prompt.md": {
