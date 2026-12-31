@@ -25,8 +25,8 @@ const tasks = [
 ];
 
 const role = {
-  executor: '主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）',
-  scorer: '下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker',
+  baseline_executor: '主导人 DeepSeek V4.1 Flash 1214（仅严格基线方案预分配；社区槽位以实际认领者为准）',
+  baseline_scorer: '测试人 GPT-6.2 Astra（仅严格基线方案预分配；社区提交由维护者另行分配独立盲评）',
   condition_a: 'A = 只给 prompt.md',
   condition_b: 'B = 固定 Skill 入口前缀 + prompt.md',
 };
@@ -47,7 +47,7 @@ for (const task of tasks) {
     title: task.title,
     category: task.category,
     mode: task.mode,
-    status: 'DRAFT_PENDING_REVIEW',
+    status: 'LOCKED_FOR_COMMUNITY',
     fixture: 'starter/',
     starter_files: starterFiles,
     prompt: 'prompt.md',
@@ -56,8 +56,10 @@ for (const task of tasks) {
     deliverable: task.deliverable,
     runs_per_condition: 3,
     runs_total: 6,
-    executor: role.executor,
-    scorer: role.scorer,
+    executor: null,
+    scorer: null,
+    baseline_executor: role.baseline_executor,
+    baseline_scorer: role.baseline_scorer,
     check_invocation: task.mode === 'readonly-audit' || task.id === 'E08' || task.id === 'E10'
       ? 'node hidden/check.mjs <workspace> <response.md>'
       : 'node hidden/check.mjs <workspace>',
@@ -97,17 +99,20 @@ tasks.forEach((task, taskIndex) => {
       check_log: `${runDir}/checks.log`,
       prompt_file: `tasks/${task.id}/prompt.md`,
       prefix: condition === 'B' ? bPrefix : '',
-      executor: role.executor,
-      scorer: role.scorer,
+      slot_status: 'OPEN',
+      claimed_by: null,
+      executor: null,
+      scorer: null,
     });
   });
 });
 
 const plan = {
   schema: 1,
-  status: 'DRAFT_PENDING_REVIEW',
+  status: 'LOCKED_FOR_COMMUNITY',
+  protocol_version: '1.0.0',
   created_for: 'frontend-engineering strict evaluation',
-  fixed_attribution: '主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra',
+  fixed_attribution: '严格基线方案署名（非社区提交执行者）：主导人 DeepSeek V4.1 Flash 1214 | 测试人 GPT-6.2 Astra',
   task_count: tasks.length,
   conditions: ['A', 'B'],
   repeats_per_condition: 3,
@@ -126,12 +131,13 @@ writeFileSync(join(repoRoot, 'assignments', 'run-plan.json'), `${JSON.stringify(
 const slotLines = [
   '# 96 个运行槽位（每模型）',
   '',
-  '> 状态：`DRAFT_PENDING_REVIEW`；顺序表正式运行前需整体锁定。',
-  '> 主 Agent：DeepSeek V4.1 Flash 1214｜下属 Agent：GPT-6.2 Astra',
+  '> 状态：`LOCKED_FOR_COMMUNITY` — 任务文本、starter、评分标准、隐藏检查脚本与 96 槽位顺序已锁定；锁定基准 commit 见 [`file-manifest.json`](file-manifest.json) 的 `locked_commit`。',
+  '> 严格基线方案署名：主导人 DeepSeek V4.1 Flash 1214｜测试人 GPT-6.2 Astra（仅表示方案发起与严格基线预分配，不代表社区提交的执行者或评分者）。',
+  '> 社区大众测评：在 [招募 Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1) 评论 `认领 <run_id>` 后，按实际执行者登记；评分者由维护者按盲评隔离原则另行分配，提交时如实记录。',
   '',
-  '| 顺序 | Batch | Run ID | 任务 | 条件 | 重复 | 运行目录 | 执行者 | 评分者 |',
-  '|---:|---:|---|---|---|---:|---|---|---|',
-  ...runSlots.map((slot) => `| ${slot.order} | ${slot.batch} | ${slot.run_id} | ${slot.task_id} | ${slot.condition} | ${slot.repeat} | \`${slot.run_dir}\` | 主导人 DeepSeek V4.1 Flash 1214 | 下属 Agent GPT-6.2 Astra |`),
+  '| 顺序 | Batch | Run ID | 任务 | 条件 | 重复 | 运行目录 | 认领状态 | 社区执行者 | 评分者（盲评） |',
+  '|---:|---:|---|---|---|---:|---|---|---|---|',
+  ...runSlots.map((slot) => `| ${slot.order} | ${slot.batch} | ${slot.run_id} | ${slot.task_id} | ${slot.condition} | ${slot.repeat} | \`${slot.run_dir}\` | 未认领 | — | — |`),
   '',
 ];
 writeFileSync(join(repoRoot, 'assignments', 'RUN-SLOTS.md'), `${slotLines.join('\n')}\n`);
@@ -148,7 +154,13 @@ for (const rel of ['README.md', 'README.ch.md', 'TEST-DOC.md', 'RULES.md', 'REVI
 
 writeFileSync(
   join(repoRoot, 'assignments', 'file-manifest.json'),
-  `${JSON.stringify({ status: 'DRAFT_PENDING_REVIEW', note: '运行前由预注册流程整体锁定；当前为评审草案。', files: fileManifest }, null, 2)}\n`,
+  `${JSON.stringify({
+    status: 'LOCKED_FOR_COMMUNITY',
+    protocol_version: '1.0.0',
+    locked_commit: null,
+    note: '任务 prompt、starter、criteria、hidden/check.mjs、B 条件前缀与 96 槽位顺序已按 locked_commit 锁定；社区单槽位提交记为 COMMUNITY-SUBMISSION。Strict Pass 仍需完成 TEST-DOC.md §9 与 RULES.md §14 全部预注册项（含版本可核验与独立盲评）；首次严格运行后禁止修改任何判定标准，违规则整轮 VOID。',
+    files: fileManifest,
+  }, null, 2)}\n`,
 );
 
 console.log(`tasks=${tasks.length} run_slots=${runSlots.length} manifest_files=${Object.keys(fileManifest).length}`);

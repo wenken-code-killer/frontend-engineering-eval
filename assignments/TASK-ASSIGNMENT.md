@@ -1,17 +1,19 @@
 # 严格测评任务分配与文件布局
 
-> 状态：`DRAFT_PENDING_REVIEW`（评审草案，尚未锁定、尚未运行）
-> 固定署名：主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra
-> 固定模型关系（不变）：**主 Agent = DeepSeek V4.1 Flash 1214；下属 Agent = GPT-6.2 Astra**
+> 状态：`LOCKED_FOR_COMMUNITY`（协议已锁定，尚未运行；锁定基准 commit 见 `file-manifest.json` 的 `locked_commit`）
+> 严格基线方案署名：主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra（仅表示方案发起与严格基线预分配，不代表社区提交的执行者或评分者）
 > 配套规范：`../TEST-DOC.md`、`../RULES.md`
 
 ## 1. 角色与职责
 
+严格基线方案预分配分层记录于 `run-plan.json` 的 `roles`；社区大众测评按槽位认领，**不预设执行者与评分者**，以 `RUN-SLOTS.md` 的认领登记和实际提交为准。
+
 | 角色 | 分配 | 职责边界 |
 |---|---|---|
-| 主 Agent（被测执行） | 主导人 DeepSeek V4.1 Flash 1214 | 逐次运行 96 个 slot；每次全新会话、全新工作目录、独立进程；不参与评分 |
-| 下属 Agent（独立评分/复核） | 测试人 GPT-6.2 Astra | 盲评；不参与执行；评分前不接触未脱敏产物与条件标签 |
-| 锁定自动检查 | 各任务 `hidden/check.mjs` | 只按锁定规则检查客观断言；结果交独立评分者复核 |
+| 严格基线执行（预分配） | 主导人 DeepSeek V4.1 Flash 1214 | 仅严格基线方案下逐次运行 96 个 slot；每次全新会话、全新工作目录、独立进程；不参与评分 |
+| 社区槽位执行者（认领登记） | 认领该 `run_id` 的贡献者 | 每次全新会话只跑 1 个已认领槽位；如实记录模型精确版本、Agent 与环境；不参与评分 |
+| 独立评分/复核 | 严格基线预分配为测试人 GPT-6.2 Astra；社区提交由维护者另行分配 | 盲评；不参与执行；评分前不接触未脱敏产物与条件标签 |
+| 锁定自动检查 | 各任务 `hidden/check.mjs` | 只按锁定规则检查客观断言；结果交独立评分者复核（运行结束后才可运行） |
 | 资产/锁管理 | Eval Harness | 复制 starter、记录环境版本与哈希、保存日志；不改判定标准 |
 | 跨模型独立复现 | 另一模型家族（后续） | 如需 `Strict Cross-Model Replication`，另按同版流程完整执行 96 次 |
 
@@ -92,11 +94,10 @@ runs/<TASK>/<A|B>/r<1..3>/
   - E05 / E08 / E10：`node hidden/check.mjs <workspace> <response.md>`
 - `meta.json`：任务类别、模式、交付物、starter 文件清单、检查调用方式。
 
-## 5. 运行前仍需确认/锁定的点
+## 5. 锁定状态与严格轮次启动前检查
 
-1. 用户评审 16 个 `prompt.md`、`criteria.md` 与 starter 是否满意；
-2. 确认后再整体生成锁文件哈希与 96-run 顺序表最终版；
-3. 预注册环境字段与评分者名单；
-4. 开始正式运行后不得再改 prompt、rubric、starter 或 `hidden/check.mjs`；违规整轮 `VOID`。
+- 已锁定（`LOCKED_FOR_COMMUNITY`）：16 项任务 `prompt.md` / `criteria.md` / `starter/` / `hidden/check.mjs`、B 条件前缀与 96-run 顺序表；逐文件 SHA-256 见 [`file-manifest.json`](file-manifest.json)，基准 commit 见其 `locked_commit` 字段。
+- 正式首次严格运行后不得再改 prompt、rubric、starter 或 `hidden/check.mjs`；违规整轮 `VOID`。
+- 启动 Strict Pass 轮次前仍需预注册：模型/Agent/系统提示词/仓库/依赖/工具/权限/运行时版本字段，以及独立评分者名单（见 `../TEST-DOC.md` §9 与 `../RULES.md` §14）；社区单槽位提交记为 `COMMUNITY-SUBMISSION`，不单独等同 Strict Pass。
 
-当前状态：**仅生成任务包与分配，不包含任何实测数据，未启动运行，未锁定哈希。**
+当前状态：**任务包与协议已锁定，不包含任何实测数据，未启动正式运行，社区槽位开放认领。**

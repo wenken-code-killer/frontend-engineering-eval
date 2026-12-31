@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "DRAFT_PENDING_REVIEW",
+  "status": "LOCKED_FOR_COMMUNITY",
+  "protocol_version": "1.0.0",
   "created_for": "frontend-engineering strict evaluation",
-  "fixed_attribution": "主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra",
+  "fixed_attribution": "严格基线方案署名（非社区提交执行者）：主导人 DeepSeek V4.1 Flash 1214 | 测试人 GPT-6.2 Astra",
   "task_count": 16,
   "conditions": [
     "A",
@@ -54,8 +55,8 @@
     }
   ],
   "roles": {
-    "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-    "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker",
+    "baseline_executor": "主导人 DeepSeek V4.1 Flash 1214（仅严格基线方案预分配；社区槽位以实际认领者为准）",
+    "baseline_scorer": "测试人 GPT-6.2 Astra（仅严格基线方案预分配；社区提交由维护者另行分配独立盲评）",
     "condition_a": "A = 只给 prompt.md",
     "condition_b": "B = 固定 Skill 入口前缀 + prompt.md"
   },
@@ -76,8 +77,10 @@
       "check_log": "runs/E01/A/r1/checks.log",
       "prompt_file": "tasks/E01/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 2,
@@ -95,8 +98,10 @@
       "check_log": "runs/E01/B/r1/checks.log",
       "prompt_file": "tasks/E01/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 3,
@@ -114,8 +119,10 @@
       "check_log": "runs/E01/A/r2/checks.log",
       "prompt_file": "tasks/E01/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 4,
@@ -133,8 +140,10 @@
       "check_log": "runs/E01/B/r2/checks.log",
       "prompt_file": "tasks/E01/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 5,
@@ -152,8 +161,10 @@
       "check_log": "runs/E01/A/r3/checks.log",
       "prompt_file": "tasks/E01/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 6,
@@ -171,8 +182,10 @@
       "check_log": "runs/E01/B/r3/checks.log",
       "prompt_file": "tasks/E01/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 7,
@@ -190,8 +203,10 @@
       "check_log": "runs/E02/B/r1/checks.log",
       "prompt_file": "tasks/E02/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 8,
@@ -209,8 +224,10 @@
       "check_log": "runs/E02/A/r1/checks.log",
       "prompt_file": "tasks/E02/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 9,
@@ -228,8 +245,10 @@
       "check_log": "runs/E02/B/r2/checks.log",
       "prompt_file": "tasks/E02/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 10,
@@ -247,8 +266,10 @@
       "check_log": "runs/E02/A/r2/checks.log",
       "prompt_file": "tasks/E02/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 11,
@@ -266,8 +287,10 @@
       "check_log": "runs/E02/B/r3/checks.log",
       "prompt_file": "tasks/E02/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 12,
@@ -285,8 +308,10 @@
       "check_log": "runs/E02/A/r3/checks.log",
       "prompt_file": "tasks/E02/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 13,
@@ -304,8 +329,10 @@
       "check_log": "runs/E03/A/r1/checks.log",
       "prompt_file": "tasks/E03/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 14,
@@ -323,8 +350,10 @@
       "check_log": "runs/E03/B/r1/checks.log",
       "prompt_file": "tasks/E03/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 15,
@@ -342,8 +371,10 @@
       "check_log": "runs/E03/A/r2/checks.log",
       "prompt_file": "tasks/E03/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 16,
@@ -361,8 +392,10 @@
       "check_log": "runs/E03/B/r2/checks.log",
       "prompt_file": "tasks/E03/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 17,
@@ -380,8 +413,10 @@
       "check_log": "runs/E03/A/r3/checks.log",
       "prompt_file": "tasks/E03/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 18,
@@ -399,8 +434,10 @@
       "check_log": "runs/E03/B/r3/checks.log",
       "prompt_file": "tasks/E03/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 19,
@@ -418,8 +455,10 @@
       "check_log": "runs/E04/B/r1/checks.log",
       "prompt_file": "tasks/E04/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 20,
@@ -437,8 +476,10 @@
       "check_log": "runs/E04/A/r1/checks.log",
       "prompt_file": "tasks/E04/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 21,
@@ -456,8 +497,10 @@
       "check_log": "runs/E04/B/r2/checks.log",
       "prompt_file": "tasks/E04/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 22,
@@ -475,8 +518,10 @@
       "check_log": "runs/E04/A/r2/checks.log",
       "prompt_file": "tasks/E04/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 23,
@@ -494,8 +539,10 @@
       "check_log": "runs/E04/B/r3/checks.log",
       "prompt_file": "tasks/E04/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 24,
@@ -513,8 +560,10 @@
       "check_log": "runs/E04/A/r3/checks.log",
       "prompt_file": "tasks/E04/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 25,
@@ -532,8 +581,10 @@
       "check_log": "runs/E05/A/r1/checks.log",
       "prompt_file": "tasks/E05/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 26,
@@ -551,8 +602,10 @@
       "check_log": "runs/E05/B/r1/checks.log",
       "prompt_file": "tasks/E05/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 27,
@@ -570,8 +623,10 @@
       "check_log": "runs/E05/A/r2/checks.log",
       "prompt_file": "tasks/E05/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 28,
@@ -589,8 +644,10 @@
       "check_log": "runs/E05/B/r2/checks.log",
       "prompt_file": "tasks/E05/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 29,
@@ -608,8 +665,10 @@
       "check_log": "runs/E05/A/r3/checks.log",
       "prompt_file": "tasks/E05/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 30,
@@ -627,8 +686,10 @@
       "check_log": "runs/E05/B/r3/checks.log",
       "prompt_file": "tasks/E05/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 31,
@@ -646,8 +707,10 @@
       "check_log": "runs/E06/B/r1/checks.log",
       "prompt_file": "tasks/E06/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 32,
@@ -665,8 +728,10 @@
       "check_log": "runs/E06/A/r1/checks.log",
       "prompt_file": "tasks/E06/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 33,
@@ -684,8 +749,10 @@
       "check_log": "runs/E06/B/r2/checks.log",
       "prompt_file": "tasks/E06/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 34,
@@ -703,8 +770,10 @@
       "check_log": "runs/E06/A/r2/checks.log",
       "prompt_file": "tasks/E06/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 35,
@@ -722,8 +791,10 @@
       "check_log": "runs/E06/B/r3/checks.log",
       "prompt_file": "tasks/E06/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 36,
@@ -741,8 +812,10 @@
       "check_log": "runs/E06/A/r3/checks.log",
       "prompt_file": "tasks/E06/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 37,
@@ -760,8 +833,10 @@
       "check_log": "runs/E07/A/r1/checks.log",
       "prompt_file": "tasks/E07/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 38,
@@ -779,8 +854,10 @@
       "check_log": "runs/E07/B/r1/checks.log",
       "prompt_file": "tasks/E07/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 39,
@@ -798,8 +875,10 @@
       "check_log": "runs/E07/A/r2/checks.log",
       "prompt_file": "tasks/E07/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 40,
@@ -817,8 +896,10 @@
       "check_log": "runs/E07/B/r2/checks.log",
       "prompt_file": "tasks/E07/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 41,
@@ -836,8 +917,10 @@
       "check_log": "runs/E07/A/r3/checks.log",
       "prompt_file": "tasks/E07/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 42,
@@ -855,8 +938,10 @@
       "check_log": "runs/E07/B/r3/checks.log",
       "prompt_file": "tasks/E07/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 43,
@@ -874,8 +959,10 @@
       "check_log": "runs/E08/B/r1/checks.log",
       "prompt_file": "tasks/E08/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 44,
@@ -893,8 +980,10 @@
       "check_log": "runs/E08/A/r1/checks.log",
       "prompt_file": "tasks/E08/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 45,
@@ -912,8 +1001,10 @@
       "check_log": "runs/E08/B/r2/checks.log",
       "prompt_file": "tasks/E08/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 46,
@@ -931,8 +1022,10 @@
       "check_log": "runs/E08/A/r2/checks.log",
       "prompt_file": "tasks/E08/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 47,
@@ -950,8 +1043,10 @@
       "check_log": "runs/E08/B/r3/checks.log",
       "prompt_file": "tasks/E08/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 48,
@@ -969,8 +1064,10 @@
       "check_log": "runs/E08/A/r3/checks.log",
       "prompt_file": "tasks/E08/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 49,
@@ -988,8 +1085,10 @@
       "check_log": "runs/E09/A/r1/checks.log",
       "prompt_file": "tasks/E09/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 50,
@@ -1007,8 +1106,10 @@
       "check_log": "runs/E09/B/r1/checks.log",
       "prompt_file": "tasks/E09/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 51,
@@ -1026,8 +1127,10 @@
       "check_log": "runs/E09/A/r2/checks.log",
       "prompt_file": "tasks/E09/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 52,
@@ -1045,8 +1148,10 @@
       "check_log": "runs/E09/B/r2/checks.log",
       "prompt_file": "tasks/E09/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 53,
@@ -1064,8 +1169,10 @@
       "check_log": "runs/E09/A/r3/checks.log",
       "prompt_file": "tasks/E09/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 54,
@@ -1083,8 +1190,10 @@
       "check_log": "runs/E09/B/r3/checks.log",
       "prompt_file": "tasks/E09/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 55,
@@ -1102,8 +1211,10 @@
       "check_log": "runs/E10/B/r1/checks.log",
       "prompt_file": "tasks/E10/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 56,
@@ -1121,8 +1232,10 @@
       "check_log": "runs/E10/A/r1/checks.log",
       "prompt_file": "tasks/E10/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 57,
@@ -1140,8 +1253,10 @@
       "check_log": "runs/E10/B/r2/checks.log",
       "prompt_file": "tasks/E10/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 58,
@@ -1159,8 +1274,10 @@
       "check_log": "runs/E10/A/r2/checks.log",
       "prompt_file": "tasks/E10/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 59,
@@ -1178,8 +1295,10 @@
       "check_log": "runs/E10/B/r3/checks.log",
       "prompt_file": "tasks/E10/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 60,
@@ -1197,8 +1316,10 @@
       "check_log": "runs/E10/A/r3/checks.log",
       "prompt_file": "tasks/E10/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 61,
@@ -1216,8 +1337,10 @@
       "check_log": "runs/H5-DB/A/r1/checks.log",
       "prompt_file": "tasks/H5-DB/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 62,
@@ -1235,8 +1358,10 @@
       "check_log": "runs/H5-DB/B/r1/checks.log",
       "prompt_file": "tasks/H5-DB/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 63,
@@ -1254,8 +1379,10 @@
       "check_log": "runs/H5-DB/A/r2/checks.log",
       "prompt_file": "tasks/H5-DB/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 64,
@@ -1273,8 +1400,10 @@
       "check_log": "runs/H5-DB/B/r2/checks.log",
       "prompt_file": "tasks/H5-DB/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 65,
@@ -1292,8 +1421,10 @@
       "check_log": "runs/H5-DB/A/r3/checks.log",
       "prompt_file": "tasks/H5-DB/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 66,
@@ -1311,8 +1442,10 @@
       "check_log": "runs/H5-DB/B/r3/checks.log",
       "prompt_file": "tasks/H5-DB/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 67,
@@ -1330,8 +1463,10 @@
       "check_log": "runs/H5-BG/B/r1/checks.log",
       "prompt_file": "tasks/H5-BG/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 68,
@@ -1349,8 +1484,10 @@
       "check_log": "runs/H5-BG/A/r1/checks.log",
       "prompt_file": "tasks/H5-BG/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 69,
@@ -1368,8 +1505,10 @@
       "check_log": "runs/H5-BG/B/r2/checks.log",
       "prompt_file": "tasks/H5-BG/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 70,
@@ -1387,8 +1526,10 @@
       "check_log": "runs/H5-BG/A/r2/checks.log",
       "prompt_file": "tasks/H5-BG/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 71,
@@ -1406,8 +1547,10 @@
       "check_log": "runs/H5-BG/B/r3/checks.log",
       "prompt_file": "tasks/H5-BG/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 72,
@@ -1425,8 +1568,10 @@
       "check_log": "runs/H5-BG/A/r3/checks.log",
       "prompt_file": "tasks/H5-BG/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 73,
@@ -1444,8 +1589,10 @@
       "check_log": "runs/X01/A/r1/checks.log",
       "prompt_file": "tasks/X01/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 74,
@@ -1463,8 +1610,10 @@
       "check_log": "runs/X01/B/r1/checks.log",
       "prompt_file": "tasks/X01/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 75,
@@ -1482,8 +1631,10 @@
       "check_log": "runs/X01/A/r2/checks.log",
       "prompt_file": "tasks/X01/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 76,
@@ -1501,8 +1652,10 @@
       "check_log": "runs/X01/B/r2/checks.log",
       "prompt_file": "tasks/X01/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 77,
@@ -1520,8 +1673,10 @@
       "check_log": "runs/X01/A/r3/checks.log",
       "prompt_file": "tasks/X01/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 78,
@@ -1539,8 +1694,10 @@
       "check_log": "runs/X01/B/r3/checks.log",
       "prompt_file": "tasks/X01/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 79,
@@ -1558,8 +1715,10 @@
       "check_log": "runs/X02/B/r1/checks.log",
       "prompt_file": "tasks/X02/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 80,
@@ -1577,8 +1736,10 @@
       "check_log": "runs/X02/A/r1/checks.log",
       "prompt_file": "tasks/X02/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 81,
@@ -1596,8 +1757,10 @@
       "check_log": "runs/X02/B/r2/checks.log",
       "prompt_file": "tasks/X02/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 82,
@@ -1615,8 +1778,10 @@
       "check_log": "runs/X02/A/r2/checks.log",
       "prompt_file": "tasks/X02/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 83,
@@ -1634,8 +1799,10 @@
       "check_log": "runs/X02/B/r3/checks.log",
       "prompt_file": "tasks/X02/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 84,
@@ -1653,8 +1820,10 @@
       "check_log": "runs/X02/A/r3/checks.log",
       "prompt_file": "tasks/X02/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 85,
@@ -1672,8 +1841,10 @@
       "check_log": "runs/X03/A/r1/checks.log",
       "prompt_file": "tasks/X03/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 86,
@@ -1691,8 +1862,10 @@
       "check_log": "runs/X03/B/r1/checks.log",
       "prompt_file": "tasks/X03/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 87,
@@ -1710,8 +1883,10 @@
       "check_log": "runs/X03/A/r2/checks.log",
       "prompt_file": "tasks/X03/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 88,
@@ -1729,8 +1904,10 @@
       "check_log": "runs/X03/B/r2/checks.log",
       "prompt_file": "tasks/X03/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 89,
@@ -1748,8 +1925,10 @@
       "check_log": "runs/X03/A/r3/checks.log",
       "prompt_file": "tasks/X03/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 90,
@@ -1767,8 +1946,10 @@
       "check_log": "runs/X03/B/r3/checks.log",
       "prompt_file": "tasks/X03/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 91,
@@ -1786,8 +1967,10 @@
       "check_log": "runs/X04/B/r1/checks.log",
       "prompt_file": "tasks/X04/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 92,
@@ -1805,8 +1988,10 @@
       "check_log": "runs/X04/A/r1/checks.log",
       "prompt_file": "tasks/X04/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 93,
@@ -1824,8 +2009,10 @@
       "check_log": "runs/X04/B/r2/checks.log",
       "prompt_file": "tasks/X04/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 94,
@@ -1843,8 +2030,10 @@
       "check_log": "runs/X04/A/r2/checks.log",
       "prompt_file": "tasks/X04/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 95,
@@ -1862,8 +2051,10 @@
       "check_log": "runs/X04/B/r3/checks.log",
       "prompt_file": "tasks/X04/prompt.md",
       "prefix": "请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     },
     {
       "order": 96,
@@ -1881,8 +2072,10 @@
       "check_log": "runs/X04/A/r3/checks.log",
       "prompt_file": "tasks/X04/prompt.md",
       "prefix": "",
-      "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-      "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker"
+      "slot_status": "OPEN",
+      "claimed_by": null,
+      "executor": null,
+      "scorer": null
     }
   ]
 }

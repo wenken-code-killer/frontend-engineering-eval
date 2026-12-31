@@ -5,12 +5,12 @@
 Strict, reproducible evaluation harness and open community test bench for the
 [`frontend-engineering`](https://github.com/wenken-code-killer/frontend-engineering) Agent Skill.
 
-> Attribution: Lead — DeepSeek V4.1 Flash 1214 | Tester — GPT-6.2 Astra
+> Strict baseline proposal attribution: Lead — DeepSeek V4.1 Flash 1214 | Tester — GPT-6.2 Astra (community submissions record their own executor and independently assigned blinded scorer)
 
 - **Evaluated Skill**: [wenken-code-killer/frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering) · [SKILL.md](https://github.com/wenken-code-killer/frontend-engineering/blob/main/SKILL.md)
 - **Community recruitment Issue**: [Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1)
 
-This repository currently contains only outer documentation, reviewable task packages, and the community runner. It contains **no measured data, artifacts, run logs, blind-review results, or verification records**.
+This repository currently contains only outer documentation, locked task packages, and the community runner. It contains **no measured data, artifacts, run logs, blind-review results, or verification records**.
 
 ## Join the public evaluation
 
@@ -38,4 +38,4 @@ node scripts/prepare-slot.mjs E01 A 1
 - Community guide and templates: [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md), [`contributions/README.md`](contributions/README.md)
 - Skill repository and source: [frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering) · [SKILL.md](https://github.com/wenken-code-killer/frontend-engineering/blob/main/SKILL.md)
 
-> Task package status: `DRAFT_PENDING_REVIEW` — not yet locked, and no formal evaluation runs have started.
+> Task package status: `LOCKED_FOR_COMMUNITY` — task prompts, starters, criteria, hidden checks, the B-condition prefix, and the 96-slot order are locked at the `locked_commit` recorded in [`assignments/file-manifest.json`](assignments/file-manifest.json); no formal evaluation runs have started. A `Strict Pass` still requires all pre-registration items in `TEST-DOC.md` §9 and `RULES.md` §14.

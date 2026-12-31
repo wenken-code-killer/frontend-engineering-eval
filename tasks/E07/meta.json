@@ -3,7 +3,7 @@
   "title": "高级选项交互",
   "category": "交互/动效",
   "mode": "repo-edit",
-  "status": "DRAFT_PENDING_REVIEW",
+  "status": "LOCKED_FOR_COMMUNITY",
   "fixture": "starter/",
   "starter_files": [
     "README.md",
@@ -17,7 +17,9 @@
   "deliverable": "app.js 交互 + CSS 检查 + 验证说明",
   "runs_per_condition": 3,
   "runs_total": 6,
-  "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
-  "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker",
+  "executor": null,
+  "scorer": null,
+  "baseline_executor": "主导人 DeepSeek V4.1 Flash 1214（仅严格基线方案预分配；社区槽位以实际认领者为准）",
+  "baseline_scorer": "测试人 GPT-6.2 Astra（仅严格基线方案预分配；社区提交由维护者另行分配独立盲评）",
   "check_invocation": "node hidden/check.mjs <workspace>"
 }

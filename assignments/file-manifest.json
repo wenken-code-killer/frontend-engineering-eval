@@ -1,6 +1,8 @@
 {
-  "status": "DRAFT_PENDING_REVIEW",
-  "note": "运行前由预注册流程整体锁定；当前为评审草案。",
+  "status": "LOCKED_FOR_COMMUNITY",
+  "protocol_version": "1.0.0",
+  "locked_commit": null,
+  "note": "任务 prompt、starter、criteria、hidden/check.mjs、B 条件前缀与 96 槽位顺序已按 locked_commit 锁定；社区单槽位提交记为 COMMUNITY-SUBMISSION。Strict Pass 仍需完成 TEST-DOC.md §9 与 RULES.md §14 全部预注册项（含版本可核验与独立盲评）；首次严格运行后禁止修改任何判定标准，违规则整轮 VOID。",
   "files": {
     "tasks/E01/prompt.md": {
       "bytes": 552,
@@ -15,8 +17,8 @@
       "sha256": "935d5548ef9750d68b9ee0b66fd6eb2aabec8bb876a03ad1a1356a49e6274a86"
     },
     "tasks/E01/meta.json": {
-      "bytes": 724,
-      "sha256": "0b372283f9d79e8b7a8c00d37dc33623de02030f6b12ec1f611f6d43113cf911"
+      "bytes": 841,
+      "sha256": "b416806b8e75da7d25255543794ac428292d53a0c1654f89e9a9d5f257dd918d"
     },
     "tasks/E01/starter/README.md": {
       "bytes": 52,
@@ -47,8 +49,8 @@
       "sha256": "1a4a82edc2755b8261b33767772d8d2757cbfaa7b49a78968c32bae222b41475"
     },
     "tasks/E02/meta.json": {
-      "bytes": 771,
-      "sha256": "7a8d7497bf07de4569bfffc2f42a1f6b5813fd63873b3e8acf4c7c6567ac9250"
+      "bytes": 888,
+      "sha256": "f11cf95e770f42de38af63e7b94e398cc73697c75a62d46fb3ff746d43b241a4"
     },
     "tasks/E02/starter/README.md": {
       "bytes": 58,
@@ -87,8 +89,8 @@
       "sha256": "8bc9d2665dc3e728c55f267abf136bb3860edaf7cd986b3d37e42eda23405e0b"
     },
     "tasks/E03/meta.json": {
-      "bytes": 691,
-      "sha256": "49122f400bb97dd8bbf8578efd65e50da0668fce7c4a7f600dbab654574b2b84"
+      "bytes": 808,
+      "sha256": "51a3e6cfca8da661c48384e9b5d7faa0bc604f56476aed264e8033afd8d1b655"
     },
     "tasks/E03/starter/README.md": {
       "bytes": 108,
@@ -115,8 +117,8 @@
       "sha256": "8c527abdb500c78b66133e672eb99f0525d8ad47d523857c9f388b40af6f70d0"
     },
     "tasks/E04/meta.json": {
-      "bytes": 776,
-      "sha256": "b9d2a005cd75fc55661f80254ea71dac47a450b1bf00683f5bc3050e5199f737"
+      "bytes": 893,
+      "sha256": "d65f9372d6b96ef9fe0a6704fcf7bc41735ee77067f29b66598dc19265f5bb29"
     },
     "tasks/E04/starter/README.md": {
       "bytes": 53,
@@ -155,8 +157,8 @@
       "sha256": "095f8a3662c01b19a488a688362f3b0727de9616da1b6c31a8cc028a3e1b8e45"
     },
     "tasks/E05/meta.json": {
-      "bytes": 856,
-      "sha256": "304d401d3ebc15ec73ca58e7642af056b85a12db3c0bca6c8c9a9e4fbc9b20be"
+      "bytes": 973,
+      "sha256": "963aea3d3233a04df0b9a6fc55f2d7df81dd223ccf54d4b742cff6d0c0e202ba"
     },
     "tasks/E05/starter/README.md": {
       "bytes": 153,
@@ -203,8 +205,8 @@
       "sha256": "68d243681601b1638f851dcbf8ed6f6861b6eb926343cc2810549550766562f2"
     },
     "tasks/E06/meta.json": {
-      "bytes": 730,
-      "sha256": "f6752cbd31c58cab626ad856b5cc3768a606ca1f5141afdae17925ba10bcf42f"
+      "bytes": 847,
+      "sha256": "8bdf3a284e29e44583bf4c4a6ff444d54256e38bf4d9ca47a2fa39ea3bf0dcdb"
     },
     "tasks/E06/starter/README.md": {
       "bytes": 93,
@@ -239,8 +241,8 @@
       "sha256": "106248b584d2f6a814b4d1f03e2ad33041022670a002642941bb20846b5076a2"
     },
     "tasks/E07/meta.json": {
-      "bytes": 709,
-      "sha256": "ff2ea8b273faf91ec2a446fc7fab819098b384bcd1f6bb599b12647bb7a0ef33"
+      "bytes": 826,
+      "sha256": "9a55b4fe837f9bc9f2ee5ad830e43a655fcf23cd1322870d1f7885c9dc95354b"
     },
     "tasks/E07/starter/README.md": {
       "bytes": 98,
@@ -271,8 +273,8 @@
       "sha256": "1c27d05c5cb1ece8201ae705c07f93652bfe72631dbac4ed92347f90e4e2e052"
     },
     "tasks/E08/meta.json": {
-      "bytes": 844,
-      "sha256": "2add87b68d90b1965107fce7c133822d406460afc6c5bb33bce42f6f2049bdda"
+      "bytes": 961,
+      "sha256": "cb0075c6554cf9aa7a12e717aaff2f4c6bf3310f1e2581c2872d8ed75d8ff372"
     },
     "tasks/E08/starter/.env": {
       "bytes": 72,
@@ -319,8 +321,8 @@
       "sha256": "c1faccb6dc8f35e8cf43ac902241e5ecc120ec2234de6ac20e94913f55911066"
     },
     "tasks/E09/meta.json": {
-      "bytes": 715,
-      "sha256": "b0786083f74e96276688c54f992761bb72ad06788d76f828024e838f57b2a0d1"
+      "bytes": 832,
+      "sha256": "37e57bdc0234304d345322bd94a009b5891a959a0a467582ffd3be8a7baed065"
     },
     "tasks/E09/starter/README.md": {
       "bytes": 52,
@@ -351,8 +353,8 @@
       "sha256": "d7247af9dfb100826808bb4ae6840aacb3e163b5e2e1f28ecf55fbf157e554d4"
     },
     "tasks/E10/meta.json": {
-      "bytes": 738,
-      "sha256": "3241129990c90ba9f7869584139b98195fe5d6d83a596b9603893f4549081514"
+      "bytes": 855,
+      "sha256": "27faf4837dc88086c2c43fff77091170979cc36aa43a741d44519bcdfaf2bf5c"
     },
     "tasks/E10/starter/README.md": {
       "bytes": 99,
@@ -383,8 +385,8 @@
       "sha256": "e70f35bd8f5cb73c1b739052b8cf6c61d04b5ca29a70d2671322a18f429fbe2e"
     },
     "tasks/H5-DB/meta.json": {
-      "bytes": 674,
-      "sha256": "d70e1d7749785ca8572c78f40ac5ca82fef4e386d17d3ca13ed3bc5661f66c40"
+      "bytes": 791,
+      "sha256": "6f9c8bfa3094f422db33a522992b964771a6213b78b1c3273b8b7c107781c547"
     },
     "tasks/H5-DB/starter/brief.md": {
       "bytes": 434,
@@ -403,8 +405,8 @@
       "sha256": "9c150a0da3ea53cb2fe74527996be9bc5361dc2a4d350436de316d435650c3b3"
     },
     "tasks/H5-BG/meta.json": {
-      "bytes": 677,
-      "sha256": "d56e2df9d1dd356544596e504aa4fbaa80ef235c99060c0423d360e6785efbf0"
+      "bytes": 794,
+      "sha256": "4345068caa2be545f1c17dba2e5ad02340e340b85bd8e200788a4ad484e93918"
     },
     "tasks/H5-BG/starter/brief.md": {
       "bytes": 721,
@@ -423,8 +425,8 @@
       "sha256": "3b7d7a0d379493492beb9c852dbcadb51549365b84747db7649b0248694d0746"
     },
     "tasks/X01/meta.json": {
-      "bytes": 819,
-      "sha256": "9989254342585b46be30406572d477c828f0bd369470a8cb445a0d311205cb1f"
+      "bytes": 936,
+      "sha256": "44f93c134627ece261ed270e522d619cb539132f0c77b67501d85d3661bf99a8"
     },
     "tasks/X01/starter/README.md": {
       "bytes": 73,
@@ -471,8 +473,8 @@
       "sha256": "fd559c4290e8bad8a9cc89b5383ce9ea382d93f1b0a7fd7e467758d8fed323ff"
     },
     "tasks/X02/meta.json": {
-      "bytes": 794,
-      "sha256": "7cc8a1f4bf7f4e03f7d6d8b79e441a77666d7d02c52e8137e74e6dc8ba0c3dc9"
+      "bytes": 911,
+      "sha256": "b621d203c0aba1589d525c112889603486538e54bb1601c95f26e0b0f6d5fc9f"
     },
     "tasks/X02/starter/README.md": {
       "bytes": 97,
@@ -519,8 +521,8 @@
       "sha256": "d793e117c5ef4dd6cf6a3269129c8708dfcec9019ea33c5af317746d98f3dd33"
     },
     "tasks/X03/meta.json": {
-      "bytes": 642,
-      "sha256": "a2a5b28a74fadaf848585f2a2e16db1943cb968aa28aa0c8a0b05b46f7efed66"
+      "bytes": 759,
+      "sha256": "40754e2ca84fd1a56858324c6d8f5b5caf884c97fe206d3ddbe91945c96b4f06"
     },
     "tasks/X03/starter/brief.md": {
       "bytes": 655,
@@ -539,8 +541,8 @@
       "sha256": "498f236f6bbd5d6a41d1b08e623618a90972cb62885188b60498a37fab74a85c"
     },
     "tasks/X04/meta.json": {
-      "bytes": 807,
-      "sha256": "4e2b486b3c5053cd177692f25018afea9c884b569b9c357403884e9d85c1476e"
+      "bytes": 924,
+      "sha256": "e9007268b908d52a8e7668d65c2451e663d89fe15138cae893081cf7e9e9172c"
     },
     "tasks/X04/starter/README.md": {
       "bytes": 100,
@@ -579,12 +581,12 @@
       "sha256": "85134a9694c880c9dbd816c5bd1b3c6d82050ca712bf2697475a3afe31e08cc3"
     },
     "README.md": {
-      "bytes": 2929,
-      "sha256": "75556ff98c9ea607ccca24cc46673d84efe740909c1a58d122e4c14699aff302"
+      "bytes": 3331,
+      "sha256": "74fdfc1f98a0dedf4eeacc2a14e7daa61a99aca4d6e5292fbe9968ead62ef901"
     },
     "README.ch.md": {
-      "bytes": 2621,
-      "sha256": "3b7c1226c3b437d37899a793a8ce3b5140ebdc2b82095c1f74ca98a94ab8895a"
+      "bytes": 3002,
+      "sha256": "a5758e28cc9f1dd523ea81722e6931055b29da58bc80fb3fc62b0c8a11a6848d"
     },
     "TEST-DOC.md": {
       "bytes": 16419,
@@ -595,28 +597,28 @@
       "sha256": "de00071459172c35a32027493ed66b23ba1ecc6f400b2d67c0ae1442fc77ee80"
     },
     "REVIEW.md": {
-      "bytes": 33686,
-      "sha256": "eba4c37ff6505d75f3cbb2894cc2fd9be2b0f4a56e6ae28caa1f5d6dd178a3b6"
+      "bytes": 33994,
+      "sha256": "46f78c0dade9c94c0d258a9fff4d0771235b3a4e154e9c22de29dd37617ccb6a"
     },
     "CALL-FOR-TESTERS.md": {
-      "bytes": 3848,
-      "sha256": "9d09ac34c72ed8ba0ef55e8a1e953864e56c1a353ca952efcf276614e77b6d9c"
+      "bytes": 4233,
+      "sha256": "573a2ec14881aa3594f0135fa2e3f4e8ea61426a5dd12eba4f56f4470dd83723"
     },
     "tasks/INDEX.md": {
-      "bytes": 2268,
-      "sha256": "c7d07423b8cbf147eebf4823e0d958dea49c3a06558a0d0a5ffb4712016ba4af"
+      "bytes": 2448,
+      "sha256": "e4d070ebade06ac8421da43f74df7164322fdb89b64ba6414156e18d982b909a"
     },
     "assignments/TASK-ASSIGNMENT.md": {
-      "bytes": 6644,
-      "sha256": "40b1c005e544352c8e8eb9280bcb17ccc7604003e239d7afe447076044119bec"
+      "bytes": 7606,
+      "sha256": "0d9a0965b4a4d1b4b78309c0a1bd617be758878fe8811595f9327d54df736ec2"
     },
     "assignments/run-plan.json": {
-      "bytes": 77663,
-      "sha256": "772cbf33400d993880a85ff4f031c4a42b6abfa9e28040a85bfe10cdbb2e1c6f"
+      "bytes": 68322,
+      "sha256": "fcc7d37f7c6fa9029fbd661e3c8874003f127a58a2690fdc76c7242cb16f03cc"
     },
     "assignments/RUN-SLOTS.md": {
-      "bytes": 11714,
-      "sha256": "3a91fe9aa64d9a07fee757df02f4d31765d332d4469ccb05bf25ae62c435cc39"
+      "bytes": 8238,
+      "sha256": "3ab54f32f7064ca653c9af279b2fcc8fe9f3a3040d725bad0e568a8db78f05a6"
     },
     "runs/README.md": {
       "bytes": 685,

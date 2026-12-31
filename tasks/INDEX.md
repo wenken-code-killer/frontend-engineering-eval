@@ -1,6 +1,6 @@
 # 任务索引（16 项）
 
-> 状态：`DRAFT_PENDING_REVIEW`。详细分配见 [`../assignments/TASK-ASSIGNMENT.md`](../assignments/TASK-ASSIGNMENT.md)；全部提示词汇总见 [`../REVIEW.md`](../REVIEW.md)。
+> 状态：`LOCKED_FOR_COMMUNITY`（任务文本、starter、评分标准与隐藏检查已锁定，基准 commit 见 [`../assignments/file-manifest.json`](../assignments/file-manifest.json) 的 `locked_commit`）。详细分配见 [`../assignments/TASK-ASSIGNMENT.md`](../assignments/TASK-ASSIGNMENT.md)；全部提示词汇总见 [`../REVIEW.md`](../REVIEW.md)。
 
 | ID | 任务 | 类型 | 模式 | Starter 文件数 | 验收 | 自动检查 |
 |---|---|---|---:|---:|---|---|

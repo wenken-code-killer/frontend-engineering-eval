@@ -12,6 +12,8 @@
 
 ### 1. 选一个槽位
 
+任务文本、starter、评分标准、隐藏检查脚本与 96 槽位顺序已按 `LOCKED_FOR_COMMUNITY` 协议锁定（基准 commit 见 [`assignments/file-manifest.json`](assignments/file-manifest.json) 的 `locked_commit`），所有社区参与者跑的是同一份任务包。
+
 从 [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md) 里选一个还没被认领的 `run_id`，例如 `E01-A1`：
 
 - `E01`：任务 ID（见 [`tasks/INDEX.md`](tasks/INDEX.md)）
@@ -50,7 +52,7 @@ node scripts/prepare-slot.mjs E01 A 1
 
 ## 必须诚实记录的字段
 
-- `run_id`、任务 ID、条件 A/B、重复号；
+- `run_id`、任务 ID、条件 A/B、重复号、社区执行者（GitHub 名；评分者由维护者按盲评隔离原则另行分配并记录）；
 - 模型精确名称与版本（不能只写营销名）、Agent 软件及版本、系统提示词/工具/权限说明；
 - 操作系统、Node、浏览器版本（如适用）、仓库 commit（`git rev-parse HEAD`）；
 - 运行日期、耗时、若可得则 token 用量；
