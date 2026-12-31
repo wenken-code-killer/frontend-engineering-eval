@@ -136,7 +136,7 @@ const slotLines = [
 ];
 writeFileSync(join(repoRoot, 'assignments', 'RUN-SLOTS.md'), `${slotLines.join('\n')}\n`);
 
-for (const rel of ['README.md', 'TEST-DOC.md', 'RULES.md', 'REVIEW.md', 'tasks/INDEX.md', 'assignments/TASK-ASSIGNMENT.md', 'assignments/run-plan.json', 'assignments/RUN-SLOTS.md', 'runs/README.md']) {
+for (const rel of ['README.md', 'README.ch.md', 'TEST-DOC.md', 'RULES.md', 'REVIEW.md', 'CALL-FOR-TESTERS.md', 'tasks/INDEX.md', 'assignments/TASK-ASSIGNMENT.md', 'assignments/run-plan.json', 'assignments/RUN-SLOTS.md', 'runs/README.md']) {
   const full = join(repoRoot, rel);
   try {
     const content = readFileSync(full);

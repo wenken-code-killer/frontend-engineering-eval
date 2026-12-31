@@ -579,8 +579,12 @@
       "sha256": "85134a9694c880c9dbd816c5bd1b3c6d82050ca712bf2697475a3afe31e08cc3"
     },
     "README.md": {
-      "bytes": 841,
-      "sha256": "2e9524938f4b272dded870b1670c9b3ecd2d5038a692dc698b8336b62972a2fa"
+      "bytes": 3016,
+      "sha256": "c68ddd06a13ce4aeb44eef505b026f8b77df3c4d3974471f6ff6a9a5a82f7ee8"
+    },
+    "README.ch.md": {
+      "bytes": 2681,
+      "sha256": "4dfd499f04a6f82ad4eff92f25fb21ad4c66cb2476cddedb341a6468f27fa4c2"
     },
     "TEST-DOC.md": {
       "bytes": 16419,
@@ -593,6 +597,10 @@
     "REVIEW.md": {
       "bytes": 33686,
       "sha256": "eba4c37ff6505d75f3cbb2894cc2fd9be2b0f4a56e6ae28caa1f5d6dd178a3b6"
+    },
+    "CALL-FOR-TESTERS.md": {
+      "bytes": 3848,
+      "sha256": "9d09ac34c72ed8ba0ef55e8a1e953864e56c1a353ca952efcf276614e77b6d9c"
     },
     "tasks/INDEX.md": {
       "bytes": 2268,

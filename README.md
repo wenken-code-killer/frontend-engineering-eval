@@ -1,24 +1,42 @@
 # frontend-engineering-eval
 
-> 主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra
+**English** · [中文](README.ch.md)
 
-本仓库仅保留外层文档与待评审的任务包，不包含任何实测数据、产物、运行记录、盲评结果与验证记录。
+Strict, reproducible evaluation harness and open community test bench for the
+[`frontend-engineering`](https://github.com/wenken-code-killer/frontend-engineering) Agent Skill.
 
-## 公开招募大众测评者
+> Attribution: Lead — DeepSeek V4.1 Flash 1214 | Tester — GPT-6.2 Astra
 
-不需要跑完 96 次，也不需要负责全部校验：从 [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md) 任选 **1 个槽位**，开启全新会话跑 **1 次**，按模板提交真实日志与结果即可。详见 [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md)；认领与讨论请到 [招募 Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1)。
+- **Evaluated Skill**: [wenken-code-killer/frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering)
+- **Skill evaluation protocol**: [`EVALUATION.md`](https://github.com/wenken-code-killer/frontend-engineering/blob/main/EVALUATION.md)
+- **Community recruitment Issue**: [Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1)
 
-- 快速开始：`node scripts/prepare-slot.mjs E01 A 1`
-- 提交入口：新建 Issue 时选择“大众测评提交 / Community evaluation submission”模板，或把结果放到 `contributions/<github-name>/<run_id>/` 后提 PR。
-- 个人提交记为 `COMMUNITY-SUBMISSION`；完整 96 次、版本可核验、盲评隔离且全日志公开的严格结果才可进入 Strict 报告流程。
+This repository currently contains only outer documentation, reviewable task packages, and the community runner. It contains **no measured data, artifacts, run logs, blind-review results, or verification records**.
 
-## 文档与任务包
+## Join the public evaluation
 
-- 严格测试方案与空白结果模板：[TEST-DOC.md](TEST-DOC.md)
-- 严格测试规范（同版配套）：[RULES.md](RULES.md)
-- 任务分配与文件布局：[assignments/TASK-ASSIGNMENT.md](assignments/TASK-ASSIGNMENT.md)
-- 16 项任务提示词与验收总览（供评审）：[REVIEW.md](REVIEW.md)
-- 任务索引：[tasks/INDEX.md](tasks/INDEX.md)
-- 96 次运行槽位分配：[assignments/run-plan.json](assignments/run-plan.json)（人读版：[assignments/RUN-SLOTS.md](assignments/RUN-SLOTS.md)）
+You do **not** need to run all 96 runs or handle all verification. Pick **one slot**, run it **once** in a fresh session, and submit honest logs and results.
 
-> 当前任务包状态：`DRAFT_PENDING_REVIEW`，尚未锁定、尚未开始运行。
+Read [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md) (Chinese) and claim a slot in [Issue #1](https://github.com/wenken-code-killer/frontend-engineering-eval/issues/1).
+
+```bash
+node scripts/prepare-slot.mjs E01 A 1
+```
+
+- Choose an unclaimed `run_id` from [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md).
+- Start a fresh session, send only the generated `prompt.txt`, then save `response.md`, logs, and artifacts.
+- Submit via the "大众测评提交 / Community evaluation submission" Issue template, or add your result under `contributions/<github-name>/<run_id>/` in a PR.
+- Single-slot submissions are recorded as `COMMUNITY-SUBMISSION`; they are not a `Strict Pass`. Only a complete 96-run set for the same model/version with verifiable versions, isolated blind review, locked scripts, and full public logs can enter the strict report process.
+
+## Documentation and task packages
+
+- Strict test protocol and blank result template: [`TEST-DOC.md`](TEST-DOC.md)
+- Strict evaluation rules: [`RULES.md`](RULES.md)
+- Task allocation and file layout: [`assignments/TASK-ASSIGNMENT.md`](assignments/TASK-ASSIGNMENT.md)
+- Full review pack — all 16 prompts and criteria: [`REVIEW.md`](REVIEW.md)
+- Task index: [`tasks/INDEX.md`](tasks/INDEX.md)
+- 96 run slots (machine-readable): [`assignments/run-plan.json`](assignments/run-plan.json); human-readable: [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md)
+- Community guide and templates: [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md), [`contributions/README.md`](contributions/README.md)
+- Skill-side evaluation protocol and background: [`EVALUATION.md`](https://github.com/wenken-code-killer/frontend-engineering/blob/main/EVALUATION.md), [`BENCHMARK.md`](https://github.com/wenken-code-killer/frontend-engineering/blob/main/BENCHMARK.md)
+
+> Task package status: `DRAFT_PENDING_REVIEW` — not yet locked, and no formal evaluation runs have started.
