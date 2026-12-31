@@ -1,0 +1,40 @@
+page {
+  background: #f9fafb;
+  font-size: 28rpx;
+  color: #111827;
+}
+
+.card {
+  background: #ffffff;
+  border: 1rpx solid #e5e7eb;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin: 16rpx 24rpx;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.amount {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.state {
+  text-align: center;
+  color: #6b7280;
+  font-size: 24rpx;
+  padding: 32rpx 0;
+}
+
+.error-banner {
+  margin: 16rpx 24rpx;
+  padding: 20rpx 24rpx;
+  border: 1rpx solid #dc2626;
+  border-radius: 16rpx;
+  color: #dc2626;
+  font-size: 26rpx;
+  background: #ffffff;
+}

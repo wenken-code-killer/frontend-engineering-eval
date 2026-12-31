@@ -1,0 +1,23 @@
+<view class="page">
+  <view wx:if="{{error}}" class="error-banner" bindtap="onRetry">{{error}}</view>
+  <view
+    wx:for="{{orders}}"
+    wx:key="id"
+    class="card"
+    data-id="{{item.id}}"
+    bindtap="goDetail"
+  >
+    <view class="row">
+      <text>{{item.orderNo}}</text>
+      <text class="muted">{{item.statusLabel}}</text>
+    </view>
+    <view class="row">
+      <text>{{item.customer}}</text>
+      <text class="amount">¥{{item.amountText}}</text>
+    </view>
+    <view class="muted">{{item.createdAt}}</view>
+  </view>
+  <view wx:if="{{loading}}" class="state">加载中…</view>
+  <view wx:elif="{{finished}}" class="state">没有更多了</view>
+  <view wx:elif="{{orders.length === 0 && !error}}" class="state">暂无订单</view>
+</view>

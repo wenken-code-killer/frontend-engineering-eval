@@ -1,0 +1,8 @@
+{
+  "appId": "com.gauge.app",
+  "appName": "Gauge 移动端",
+  "webDir": "../h5/dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

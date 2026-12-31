@@ -1,0 +1,12 @@
+{
+  "description": "Gauge 小程序端（v2 被测项目原生骨架）",
+  "appid": "touristappid",
+  "compileType": "miniprogram",
+  "libVersion": "3.4.3",
+  "setting": {
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "urlCheck": false
+  }
+}

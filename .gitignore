@@ -4,3 +4,8 @@ coverage/
 local-runs/
 node_modules/
 blind/
+unpackage/
+.capacitor/
+apps/app/ios/
+apps/app/android/
+apps/app/resources/
