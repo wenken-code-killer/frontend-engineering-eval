@@ -1,3 +1,6 @@
 dist/
 coverage/
 *.local
+local-runs/
+node_modules/
+blind/
