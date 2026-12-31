@@ -4,6 +4,16 @@
 
 本仓库仅保留外层文档与待评审的任务包，不包含任何实测数据、产物、运行记录、盲评结果与验证记录。
 
+## 公开招募大众测评者
+
+不需要跑完 96 次，也不需要负责全部校验：从 [`assignments/RUN-SLOTS.md`](assignments/RUN-SLOTS.md) 任选 **1 个槽位**，开启全新会话跑 **1 次**，按模板提交真实日志与结果即可。详见 [`CALL-FOR-TESTERS.md`](CALL-FOR-TESTERS.md)。
+
+- 快速开始：`node scripts/prepare-slot.mjs E01 A 1`
+- 提交入口：新建 Issue 时选择“大众测评提交 / Community evaluation submission”模板，或把结果放到 `contributions/<github-name>/<run_id>/` 后提 PR。
+- 个人提交记为 `COMMUNITY-SUBMISSION`；完整 96 次、版本可核验、盲评隔离且全日志公开的严格结果才可进入 Strict 报告流程。
+
+## 文档与任务包
+
 - 严格测试方案与空白结果模板：[TEST-DOC.md](TEST-DOC.md)
 - 严格测试规范（同版配套）：[RULES.md](RULES.md)
 - 任务分配与文件布局：[assignments/TASK-ASSIGNMENT.md](assignments/TASK-ASSIGNMENT.md)

@@ -1,0 +1,67 @@
+name: 大众测评提交 / Community evaluation submission
+description: 提交一个槽位的独立运行结果（不需要跑完 96 次）
+title: "[Evaluation] <run_id> · <model name and version>"
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢参与！请先阅读仓库根目录的 `CALL-FOR-TESTERS.md`。
+        只提交真实结果；失败、超时、负向与持平同样有价值，不需要重跑挑成功结果。
+  - type: input
+    id: run_id
+    attributes:
+      label: run_id / 槽位
+      description: 例如 E01-A1、H5-DB-B2
+      placeholder: E01-A1
+    validations:
+      required: true
+  - type: dropdown
+    id: condition
+    attributes:
+      label: 条件
+      options:
+        - A（无 Skill）
+        - B（有 Skill）
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: 模型精确名称与版本
+      description: 不要只写营销名；例如 provider/model@version 或快照 ID
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent 软件与版本 / 系统提示词哈希
+      description: 写明宿主/Agent 软件、版本、运行模式；不可得时写 unknown 并说明原因
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境与仓库 commit
+      description: OS、Node、浏览器版本、仓库 commit（git rev-parse HEAD）、运行日期、耗时/token（若可得）
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 提交材料
+      description: 请粘贴或附上 response.md、trace/命令日志、产物 diff/截图、hidden/check.mjs 输出（运行结束后才运行）
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 异常、失败或限制
+      description: 是否有中断、超时、环境异常、未检查项？请如实说明
+  - type: checkboxes
+    id: honesty
+    attributes:
+      label: 真实性声明
+      options:
+        - label: 我确认结果是本次独立运行的真实输出，未篡改 starter、评测脚本或日志，且未包含真实密钥/私人信息。
+          required: true
