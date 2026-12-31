@@ -1,0 +1,51 @@
+:root {
+  --g-primary: #2563eb;
+  --g-primary-weak: #dbeafe;
+  --g-surface: #ffffff;
+  --g-muted: #f9fafb;
+  --g-hover: #f3f4f6;
+  --g-border: #e5e7eb;
+  --g-text: #111827;
+  --g-text-muted: #6b7280;
+  --g-danger: #dc2626;
+  --g-success: #16a34a;
+  --g-warning: #d97706;
+  --g-radius-sm: 6px;
+  --g-radius-md: 8px;
+  --g-radius-lg: 12px;
+  --g-spacing-1: 4px;
+  --g-spacing-2: 8px;
+  --g-spacing-3: 12px;
+  --g-spacing-4: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --g-primary: #3b82f6;
+    --g-primary-weak: #1e3a8a;
+    --g-surface: #1f2937;
+    --g-muted: #111827;
+    --g-hover: #374151;
+    --g-border: #374151;
+    --g-text: #f9fafb;
+    --g-text-muted: #9ca3af;
+    --g-danger: #f87171;
+    --g-success: #4ade80;
+    --g-warning: #fbbf24;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--g-text);
+  background: var(--g-muted);
+}
+
+button {
+  font-family: inherit;
+}
