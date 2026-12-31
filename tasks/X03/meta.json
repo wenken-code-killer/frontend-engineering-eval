@@ -1,0 +1,20 @@
+{
+  "id": "X03",
+  "title": "风格选择与反 AI-slop",
+  "category": "设计决策",
+  "mode": "readonly-plan",
+  "status": "DRAFT_PENDING_REVIEW",
+  "fixture": "starter/",
+  "starter_files": [
+    "brief.md"
+  ],
+  "prompt": "prompt.md",
+  "criteria": "criteria.md",
+  "hidden_check": "hidden/check.mjs",
+  "deliverable": "STYLE-BRIEF.md",
+  "runs_per_condition": 3,
+  "runs_total": 6,
+  "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
+  "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker",
+  "check_invocation": "node hidden/check.mjs <workspace>"
+}

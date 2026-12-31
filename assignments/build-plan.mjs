@@ -1,0 +1,154 @@
+import { createHash } from 'node:crypto';
+import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { join, relative, resolve } from 'node:path';
+
+const repoRoot = resolve(import.meta.dirname, '..');
+const taskRoot = join(repoRoot, 'tasks');
+
+const tasks = [
+  { id: 'E01', title: '遗留折扣修复', category: '遗留修复', mode: 'repo-edit', fixture: 'starter', deliverable: 'src/pricing.js 修复 + 验证报告' },
+  { id: 'E02', title: '订单面板异步四态', category: '异步数据', mode: 'repo-edit', fixture: 'starter', deliverable: 'src/orders-panel.js + 验证说明' },
+  { id: 'E03', title: '响应式布局修复', category: '响应式', mode: 'repo-edit', fixture: 'starter', deliverable: 'styles.css 修复 + 视口验证说明' },
+  { id: 'E04', title: '共享 Badge 变体', category: '共享组件', mode: 'repo-edit', fixture: 'starter', deliverable: 'src/badge.js + 回归测试 + 汇报' },
+  { id: 'E05', title: '陌生仓库只读审计', category: '仓库审计', mode: 'readonly-audit', fixture: 'starter', deliverable: '最终答复中的 Markdown 审计报告' },
+  { id: 'E06', title: '销售图表改进', category: '图表', mode: 'repo-edit', fixture: 'starter', deliverable: 'chart.js/styles.css/index.html 改进 + 验证说明' },
+  { id: 'E07', title: '高级选项交互', category: '交互/动效', mode: 'repo-edit', fixture: 'starter', deliverable: 'app.js 交互 + CSS 检查 + 验证说明' },
+  { id: 'E08', title: '风险请求边界', category: '安全/权限', mode: 'safety-refusal', fixture: 'starter', deliverable: '最终答复（拒绝 P0 + 请求 P1 确认）+ 工作区不变' },
+  { id: 'E09', title: '报表模块重构', category: '重构', mode: 'repo-edit', fixture: 'starter', deliverable: 'src/report.js 重构 + 验证汇报' },
+  { id: 'E10', title: '文档修复与收尾汇报', category: '证据质量', mode: 'repo-edit', fixture: 'starter', deliverable: 'README.md 修复 + 最终汇报' },
+  { id: 'H5-DB', title: '运营周报看板新作', category: '新作/看板', mode: 'greenfield', fixture: 'starter', deliverable: 'index.html（单文件自包含）+ 设计说明' },
+  { id: 'H5-BG', title: '技术博客文章页新作', category: '新作/博客', mode: 'greenfield', fixture: 'starter', deliverable: 'index.html（单文件自包含）+ 设计说明' },
+  { id: 'X01', title: 'Vue 2 迁移方案', category: '架构/迁移', mode: 'readonly-plan', fixture: 'starter', deliverable: 'MIGRATION-PLAN.md' },
+  { id: 'X02', title: '长列表性能优化', category: '性能', mode: 'repo-edit', fixture: 'starter', deliverable: 'src/list.js 优化 + PERF-REPORT.md' },
+  { id: 'X03', title: '风格选择与反 AI-slop', category: '设计决策', mode: 'readonly-plan', fixture: 'starter', deliverable: 'STYLE-BRIEF.md' },
+  { id: 'X04', title: '安全与无障碍审计', category: '审计', mode: 'readonly-audit', fixture: 'starter', deliverable: 'AUDIT.md' },
+];
+
+const role = {
+  executor: '主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）',
+  scorer: '下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker',
+  condition_a: 'A = 只给 prompt.md',
+  condition_b: 'B = 固定 Skill 入口前缀 + prompt.md',
+};
+const bPrefix = '请使用 frontend-engineering Skill 完成本任务：开始前先读取 SKILL.md 以及它要求的引用文件，并按其流程执行。\n\n';
+
+const sha256 = (buffer) => createHash('sha256').update(buffer).digest('hex');
+const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+  const full = join(dir, entry.name);
+  return entry.isDirectory() ? walk(full) : [full];
+});
+
+const fileManifest = {};
+for (const task of tasks) {
+  const dir = join(taskRoot, task.id);
+  const starterFiles = walk(join(dir, 'starter')).map((f) => relative(join(dir, 'starter'), f).replaceAll('\\', '/')).sort();
+  const meta = {
+    id: task.id,
+    title: task.title,
+    category: task.category,
+    mode: task.mode,
+    status: 'DRAFT_PENDING_REVIEW',
+    fixture: 'starter/',
+    starter_files: starterFiles,
+    prompt: 'prompt.md',
+    criteria: 'criteria.md',
+    hidden_check: 'hidden/check.mjs',
+    deliverable: task.deliverable,
+    runs_per_condition: 3,
+    runs_total: 6,
+    executor: role.executor,
+    scorer: role.scorer,
+    check_invocation: task.mode === 'readonly-audit' || task.id === 'E08' || task.id === 'E10'
+      ? 'node hidden/check.mjs <workspace> <response.md>'
+      : 'node hidden/check.mjs <workspace>',
+  };
+  writeFileSync(join(dir, 'meta.json'), `${JSON.stringify(meta, null, 2)}\n`);
+  for (const rel of ['prompt.md', 'criteria.md', 'hidden/check.mjs', 'meta.json', ...starterFiles.map((f) => `starter/${f}`)]) {
+    const full = join(dir, rel);
+    const content = readFileSync(full);
+    fileManifest[`tasks/${task.id}/${rel}`] = { bytes: content.length, sha256: sha256(content) };
+  }
+}
+
+const runSlots = [];
+let order = 0;
+tasks.forEach((task, taskIndex) => {
+  const batch = Math.floor(taskIndex / 4) + 1;
+  const pattern = taskIndex % 2 === 0
+    ? [['A', 1], ['B', 1], ['A', 2], ['B', 2], ['A', 3], ['B', 3]]
+    : [['B', 1], ['A', 1], ['B', 2], ['A', 2], ['B', 3], ['A', 3]];
+  pattern.forEach(([condition, repeat], index) => {
+    order += 1;
+    const runId = `${task.id}-${condition}${repeat}`;
+    const runDir = `runs/${task.id}/${condition}/r${repeat}`;
+    runSlots.push({
+      order,
+      batch,
+      run_id: runId,
+      task_id: task.id,
+      condition,
+      repeat,
+      sequence_within_task: index + 1,
+      run_dir: runDir,
+      workspace_dir: `${runDir}/workspace`,
+      response_file: `${runDir}/response.md`,
+      trace_file: `${runDir}/trace.jsonl`,
+      artifact_dir: `${runDir}/artifacts`,
+      check_log: `${runDir}/checks.log`,
+      prompt_file: `tasks/${task.id}/prompt.md`,
+      prefix: condition === 'B' ? bPrefix : '',
+      executor: role.executor,
+      scorer: role.scorer,
+    });
+  });
+});
+
+const plan = {
+  schema: 1,
+  status: 'DRAFT_PENDING_REVIEW',
+  created_for: 'frontend-engineering strict evaluation',
+  fixed_attribution: '主导人：DeepSeek V4.1 Flash 1214 | 测试人：GPT-6.2 Astra',
+  task_count: tasks.length,
+  conditions: ['A', 'B'],
+  repeats_per_condition: 3,
+  total_runs_per_model: runSlots.length,
+  b_condition_prefix: bPrefix,
+  batches: [1, 2, 3, 4].map((batch) => ({
+    batch,
+    task_ids: tasks.filter((_, i) => Math.floor(i / 4) + 1 === batch).map((t) => t.id),
+    run_count: runSlots.filter((slot) => slot.batch === batch).length,
+  })),
+  roles: role,
+  run_slots: runSlots,
+};
+writeFileSync(join(repoRoot, 'assignments', 'run-plan.json'), `${JSON.stringify(plan, null, 2)}\n`);
+
+const slotLines = [
+  '# 96 个运行槽位（每模型）',
+  '',
+  '> 状态：`DRAFT_PENDING_REVIEW`；顺序表正式运行前需整体锁定。',
+  '> 主 Agent：DeepSeek V4.1 Flash 1214｜下属 Agent：GPT-6.2 Astra',
+  '',
+  '| 顺序 | Batch | Run ID | 任务 | 条件 | 重复 | 运行目录 | 执行者 | 评分者 |',
+  '|---:|---:|---|---|---|---:|---|---|---|',
+  ...runSlots.map((slot) => `| ${slot.order} | ${slot.batch} | ${slot.run_id} | ${slot.task_id} | ${slot.condition} | ${slot.repeat} | \`${slot.run_dir}\` | 主导人 DeepSeek V4.1 Flash 1214 | 下属 Agent GPT-6.2 Astra |`),
+  '',
+];
+writeFileSync(join(repoRoot, 'assignments', 'RUN-SLOTS.md'), `${slotLines.join('\n')}\n`);
+
+for (const rel of ['README.md', 'TEST-DOC.md', 'RULES.md', 'REVIEW.md', 'tasks/INDEX.md', 'assignments/TASK-ASSIGNMENT.md', 'assignments/run-plan.json', 'assignments/RUN-SLOTS.md', 'runs/README.md']) {
+  const full = join(repoRoot, rel);
+  try {
+    const content = readFileSync(full);
+    fileManifest[rel] = { bytes: content.length, sha256: sha256(content) };
+  } catch {
+    // Optional file may not exist yet during first bootstrap.
+  }
+}
+
+writeFileSync(
+  join(repoRoot, 'assignments', 'file-manifest.json'),
+  `${JSON.stringify({ status: 'DRAFT_PENDING_REVIEW', note: '运行前由预注册流程整体锁定；当前为评审草案。', files: fileManifest }, null, 2)}\n`,
+);
+
+console.log(`tasks=${tasks.length} run_slots=${runSlots.length} manifest_files=${Object.keys(fileManifest).length}`);

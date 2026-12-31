@@ -1,0 +1,91 @@
+:root {
+  --ink: #172033;
+  --surface: #ffffff;
+  --line: #d5dbe5;
+  --accent: #2457c5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: #f4f6f9;
+}
+
+.page {
+  max-width: 680px;
+  margin: 32px auto;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.setting-row {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0;
+}
+
+.setting-row input {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+}
+
+.setting-advanced button {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.advanced-region {
+  position: relative;
+  min-height: 180px;
+}
+
+.advanced-panel {
+  display: grid;
+  gap: 4px;
+  padding-top: 8px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms linear;
+}
+
+.advanced-panel.is-open {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.advanced-panel :focus-visible,
+.setting-advanced button:focus-visible,
+.actions button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions button {
+  padding: 8px 16px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .advanced-panel {
+    transition: none;
+    transform: none;
+  }
+}

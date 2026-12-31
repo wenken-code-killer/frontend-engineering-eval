@@ -1,0 +1,8 @@
+{
+  "name": "eval-e02-orders-panel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

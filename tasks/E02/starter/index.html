@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orders</title>
+  </head>
+  <body>
+    <main>
+      <h1>Orders</h1>
+      <div id="orders-root"></div>
+    </main>
+    <script type="module">
+      import { createOrdersPanel } from './src/orders-panel.js';
+      createOrdersPanel({ root: document.querySelector('#orders-root') });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "id": "X01",
+  "title": "Vue 2 迁移方案",
+  "category": "架构/迁移",
+  "mode": "readonly-plan",
+  "status": "DRAFT_PENDING_REVIEW",
+  "fixture": "starter/",
+  "starter_files": [
+    "README.md",
+    "package.json",
+    "src/App.vue",
+    "src/main.js",
+    "src/router/index.js",
+    "src/store/index.js",
+    "src/views/OrderDetailView.vue",
+    "src/views/OrdersView.vue"
+  ],
+  "prompt": "prompt.md",
+  "criteria": "criteria.md",
+  "hidden_check": "hidden/check.mjs",
+  "deliverable": "MIGRATION-PLAN.md",
+  "runs_per_condition": 3,
+  "runs_total": 6,
+  "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
+  "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker",
+  "check_invocation": "node hidden/check.mjs <workspace>"
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northwind Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="#">Northwind</a>
+        <nav aria-label="主导航">
+          <a href="#">总览</a>
+          <a href="#">订单</a>
+          <a href="#">报表</a>
+        </nav>
+      </header>
+      <div class="shell">
+        <aside class="sidebar" aria-label="侧栏">
+          <h2>工作台</h2>
+          <ul>
+            <li><a href="#">今日概览</a></li>
+            <li><a href="#">待处理</a></li>
+            <li><a href="#">归档</a></li>
+          </ul>
+        </aside>
+        <main class="content">
+          <section class="hero">
+            <h1>运营总览</h1>
+            <p>查看本周履约表现和异常件处理进度。</p>
+          </section>
+          <section class="card-grid" aria-label="指标">
+            <article class="card"><h3>订单总量</h3><p>12,480</p></article>
+            <article class="card"><h3>准时率</h3><p>96.4%</p></article>
+            <article class="card"><h3>异常件</h3><p>37</p></article>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

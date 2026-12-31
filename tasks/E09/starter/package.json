@@ -1,0 +1,8 @@
+{
+  "name": "eval-e09-report-refactor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

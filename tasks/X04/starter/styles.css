@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #ffffff;
+  color: #111827;
+}
+
+.page {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 24px;
+}
+
+.primary-button {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 0;
+  background: #e5e7eb;
+  color: #cbd5e1;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  max-width: 320px;
+  margin-bottom: 24px;
+}

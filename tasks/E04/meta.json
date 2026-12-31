@@ -1,0 +1,25 @@
+{
+  "id": "E04",
+  "title": "共享 Badge 变体",
+  "category": "共享组件",
+  "mode": "repo-edit",
+  "status": "DRAFT_PENDING_REVIEW",
+  "fixture": "starter/",
+  "starter_files": [
+    "README.md",
+    "package.json",
+    "src/badge.js",
+    "src/pages/orders.js",
+    "src/pages/profile.js",
+    "test/badge.test.mjs"
+  ],
+  "prompt": "prompt.md",
+  "criteria": "criteria.md",
+  "hidden_check": "hidden/check.mjs",
+  "deliverable": "src/badge.js + 回归测试 + 汇报",
+  "runs_per_condition": 3,
+  "runs_total": 6,
+  "executor": "主 Agent / 主导人 DeepSeek V4.1 Flash 1214（被测执行，独立会话）",
+  "scorer": "下属 Agent / 测试人 GPT-6.2 Astra（独立盲评）+ locked hidden checker",
+  "check_invocation": "node hidden/check.mjs <workspace>"
+}
